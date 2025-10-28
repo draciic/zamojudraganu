@@ -1,0 +1,237 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #0a0a0a;
+  color: #fff;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 30px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+header .logo img {
+  height: 40px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: green;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  border-color: green	;
+  color: #00aaff;
+  border-radius: 4px;
+}
+
+
+main {
+  padding-top: 70px; 
+  padding-bottom: 20px;
+}
+
+
+.upper {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.upper .left, .upper .right {
+  width: 60%;
+  background-color: black;
+  padding: 20px;
+}
+
+.image-container img {
+  width: 100%;
+  display: block;
+  border-radius: 1px;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 20px; 
+  left: 20px; 
+  color: #fff;
+  background-color: rgba(0,0,0,0.5); 
+  padding: 10px 20px;
+  border-radius: 1px;
+}
+
+}
+
+.upper h2 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+
+.lower {
+  margin: 20px;
+  background-color: #111;
+  padding: 20px;
+
+}
+
+.lower h2 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+
+.trailer {
+  margin: 20px;
+  background-color: #111;
+  padding: 20px;
+
+  text-align: center;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%; 
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
+
+
+
+
+.sign-up {
+  background-color: #111; 
+  color: green;            
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+.sign-up h2 {
+  color: white;         
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.sign-up p {
+  color: white;           
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.sign-up form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.sign-up input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  bor
+
+
+
+
+.signup-button-container {
+  text-align: center; 
+  margin: 20px 0;
+}
+
+.signup-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;                       
+  background: linear-gradient(135deg, #28a745, #20c997); 
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* blaga senka */
+  transition: all 0.3s ease;
+}
+
+.signup-button:hover {
+  background: linear-gradient(135deg, #20c997, #28a745); 
+  transform: translateY(-2px);                         
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+
+}
+
+
+
+.image-container {
+  position: relative; /* roditelj mora imati relative da bi dugme radilo apsolutno */
+  display: inline-block; /* ili block ako želiš da zauzme ceo red */
+}
+
+.my-image {
+  display: block;
+  width: 300px; /* veličina slike po želji */
+  height: auto;
+}
+
+.my-button {
+  position: absolute;
+  top: 50%;    /* vertikalno centriranje */
+  left: 50%;   /* horizontalno centriranje */
+  transform: translate(-50%, -50%); /* pomera dugme tako da bude centrirano */
+  padding: 10px 20px;
+  background-color: #28a745; /* zelena boja */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.my-button:hover {
+  background-color: #1f7a34; /* tamnija nijansa pri hoveru */
+}
